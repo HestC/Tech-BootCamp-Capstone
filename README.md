@@ -1,2 +1,2 @@
-# Tech-BootCamp-Capstone
-brainstorming ideas and resources for capstone
+# Tech-BootCamp
+ideas,resources and brainstorming
